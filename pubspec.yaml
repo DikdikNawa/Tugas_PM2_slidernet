@@ -52,11 +52,11 @@ dev_dependencies:
 # The following section is specific to Flutter packages.
 flutter:
   assets:
-    - assets/jojo.jpg
-    - assets/onepiece.jpg
-    - assets/blackclover.jpg
-    - assets/hunterxhunter.jpg
-    - assets/attackontitan.jpg
+    - assets/frieren.jpg
+    - assets/genshin.jpg
+    - assets/SAO.jpg
+    - assets/shelter rin.jpg
+    - assets/spyxfamily.jpg
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
